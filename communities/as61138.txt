@@ -2,13 +2,15 @@
 # Informational Communities
 
 # Origin
-61138:10,Originated locally
+61138:10,Originated by AS61138 [AKL-NZ]
 
 # Transit
 61138:1000,Learned from transit
 61138:2010,Learned from transit AS64073 (Vetta)
+61138:2020,Learned from transit AS55850 (Mercury)
 61138:2030,Learned from transit AS45177 (Devoli)
 61138:2040,Learned from transit AS6939 (Hurricane Electric)
+61138:2050,Learned from transit AS49915 (Megaport)
 61138:2060,Learned from transit AS174 (Cogent)
 
 # Internet Exchange
@@ -18,6 +20,9 @@
 61138:3920,Learned from EdgeIX (Auckland)
 61138:3921,Learned from EdgeIX (Auckland) peer
 61138:3922,Learned from EdgeIX (Auckland) route server
+61138:3930,Learned from MegaIX (Auckland)
+61138:3931,Learned from MegaIX (Auckland) peers
+61138:3932,Learned from MegaIX (Auckland) route servers
 
 # Downstreams
 61138:4000,Learned from downstream
@@ -28,6 +33,11 @@
 # Action Communities
 
 61138:666,Blackhole
+
+61138:9011,Prepend AS61138 once to AS55850 (Mercury)
+61138:9012,Prepend AS61138 twice to AS55850 (Mercury)
+61138:9013,Prepend AS61138 3 times to AS55850 (Mercury)
+61138:9019,Do not announce to AS55850 (Mercury)
 
 61138:9021,Prepend AS61138 once to AS45177 (Devoli)
 61138:9022,Prepend AS61138 twice to AS45177 (Devoli)
@@ -58,3 +68,13 @@
 61138:9072,Prepend AS61138 twice to EdgeIX (Auckland)
 61138:9073,Prepend AS61138 3 times to EdgeIX (Auckland)
 61138:9079,Do not announce to EdgeIX (Auckland)
+
+61138:9081,Prepend AS61138 once to AS49915 (Megaport)
+61138:9082,Prepend AS61138 twice to AS49915 (Megaport)
+61138:9083,Prepend AS61138 3 times to AS49915 (Megaport)
+61138:9089,Do not announce to AS49915 (Megaport)
+
+61138:9091,Prepend AS61138 once to MegaIX (Auckland)
+61138:9092,Prepend AS61138 twice to MegaIX (Auckland)
+61138:9093,Prepend AS61138 3 times to MegaIX (Auckland)
+61138:9099,Do not announce to MegaIX (Auckland)
